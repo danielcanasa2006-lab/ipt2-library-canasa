@@ -51,17 +51,20 @@ The filtered array could have numbered keys with gaps. JSON might then be return
 ## Screenshots to add before submission
 Add your own screenshots in this README:
 - [ ] Valid `fixed.json` in JSONLint
+![error](<screenshot/8 json error.png>)
+![fixed](<screenshot/8 json fixed.png>)
 - [ ] Valid `books.json` in JSONLint
+![working](<screenshot/books json.png>)
 - [ ] Working `catalog.php` page
+![working](screenshot/catalog.png)
 - [ ] `catalog.php` showing the invalid JSON error (temporarily remove a comma in `books.json`, refresh, then restore the comma)
+![removed comma](<screenshot/catalog missing comma.png>)
 - [ ] Four API filter requests in Postman, showing status code and Content-Type
+![request1](screenshot/request1.png)
+![request2](screenshot/request2.png)
+![request3](screenshot/request3.png)
+![request4](screenshot/request4.png)
 - [ ] Working `books-db.php` request in Postman
+![working](<screenshot/working books.png>)
 - [ ] `books-db.php` 500 response after stopping MySQL
-
-## Before submitting
-- Replace the name and section above.
-- Rename the folder to `ipt2-library-YOURLASTNAME` and update the URL examples if you change the folder name.
-- Take and insert the required screenshots. They must come from your own XAMPP and Postman tests.
-- Push the folder to your GitHub repository and submit the repository link in your LMS.
-
-**Note:** The code and sample data are prepared, but screenshots, actual local testing, GitHub upload, and LMS submission still need to be done by you.
+![stoppingmysql](<screenshot/stopping mysql.png>)
